@@ -1,12 +1,12 @@
 - **Surok**
   - **Configs**
-    - [Main config file](https://github.com/Difrex/surok/wiki/Main-config-file)
-    - [App config file](https://github.com/Difrex/surok/wiki/App-config-file)
-    - [Templates](https://github.com/Difrex/surok/wiki/Templates)
+    - [Main config file](https://github.com/Surkoveds/surok/wiki/Main-config-file)
+    - [App config file](https://github.com/Surkoveds/surok/wiki/App-config-file)
+    - [Templates](https://github.com/Surkoveds/surok/wiki/Templates)
   - **Usage**
-    - [Use Surok with supervisord](https://github.com/Difrex/surok/wiki/Use-Surok-with-supervisord)
+    - [Use Surok with supervisord](https://github.com/Surkoveds/surok/wiki/Use-Surok-with-supervisord)
 - **Contributing**
-  * [How to contribute](https://github.com/Difrex/surok/wiki/Contributing)
+  * [How to contribute](https://github.com/Surkoveds/surok/wiki/Contributing)
 - **Authors**
   * Denis Zheleztsov <difrex.punk@gmail.com>
   * Denis Ryabyy <vv1r0x@gmail.com>
