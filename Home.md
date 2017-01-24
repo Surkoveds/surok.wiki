@@ -7,6 +7,7 @@
     - [Use Surok with supervisord](https://github.com/Surkoveds/surok/wiki/Use-Surok-with-supervisord)
 - **Contributing**
   * [How to contribute](https://github.com/Surkoveds/surok/wiki/Contributing)
+  * [Roadmap](https://github.com/Surkoveds/surok/wiki/Roadmap)
 - **Authors**
   * Denis Zheleztsov <difrex.punk@gmail.com>
   * Denis Ryabyy <vv1r0x@gmail.com>
