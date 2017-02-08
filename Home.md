@@ -13,3 +13,4 @@ Remeber: all actual documentation are placed in the [docs](https://github.com/Su
 - **Authors**
   * Denis Zheleztsov <difrex.punk@gmail.com>
   * Denis Ryabyy <vv1r0x@gmail.com>
+  * Evgeniy Vasilev <oren-ibc@yandex.ru>
