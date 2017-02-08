@@ -1,3 +1,5 @@
+Remeber: all actual documentation are placed in the [docs](https://github.com/Surkoveds/surok/tree/master/docs) dicrectory
+
 - **Surok**
   - **Configs**
     - [Main config file](https://github.com/Surkoveds/surok/wiki/Main-config-file)
