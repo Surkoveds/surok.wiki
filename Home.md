@@ -1,4 +1,4 @@
-Remeber: all actual documentation are placed in the [docs](https://github.com/Surkoveds/surok/tree/master/docs) dicrectory
+Remeber: all actual documentation are placed in the [docs](https://github.com/Surkoveds/surok/tree/master/docs) directory
 
 - **Surok**
   - **Configs**
